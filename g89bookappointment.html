@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>G89 Salon Appointment</title>
+    <link rel="stylesheet" href="g89bookkppointment.css">
+</head>
+<body>
+
+    <div class="container">
+        <form id="appointmentForm" class="booking-form">
+            <h1>G89 Salon</h1>
+            <p>Book Your Appointment</p>
+
+            <div class="input-group">
+                <label>Full Name</label>
+                <input type="text" id="name" placeholder="Enter your name">
+            </div>
+
+            <div class="input-group">
+                <label>Phone Number</label>
+                <input type="tel" id="phone" placeholder="Enter phone number">
+            </div>
+
+            <div class="input-group">
+                <label>Email</label>
+                <input type="email" id="email" placeholder="Enter email">
+            </div>
+
+            <div class="input-group">
+                <label>Select Service</label>
+                <select id="service">
+                    <option value="">Choose a service</option>
+                    <option>Hair Styling</option>
+                    <option>Hair Coloring</option>
+                    <option>Makeup</option>
+                    <option>Facial Treatment</option>
+                    <option>Manicure & Pedicure</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label>Appointment Date</label>
+                <input type="date" id="date">
+            </div>
+
+            <div class="input-group">
+                <label>Appointment Time</label>
+                <input type="time" id="time">
+            </div>
+
+            <div class="input-group">
+                <label>Additional Notes</label>
+                <textarea id="notes" rows="4" placeholder="Any special requests?"></textarea>
+            </div>
+
+           
+        </form>
+
+        <div class="success" id="successMessage">
+            ✅ Appointment Booked Successfully!
+        </div>
+    </div>
+
+    <script src="g89bookappointment.js"></script>
+
+</body>
+</html>
